@@ -3,4 +3,6 @@ project(temperatura)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(temperatura main.cpp)
+add_executable(temperatura main.cpp
+        temperatura.cpp
+        temperatura.h)
